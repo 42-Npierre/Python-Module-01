@@ -20,12 +20,12 @@ class plant:
 def ft_plant_growth() -> None:
     rose = plant("Rose", 25, 2)
     print("=== Garden Plant Growth ===")
-    plant.show(rose)
+    rose.show()
     for n in range(7):
         print(f"=== day {n + 1} ===")
-        plant.grow(rose)
-        plant.age(rose)
-        plant.show(rose)
+        rose.grow()
+        rose.age()
+        rose.show()
     print(f"Growth this week: {rose.fullgrowth}cm")
 
 

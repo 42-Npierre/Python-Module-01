@@ -26,7 +26,7 @@ def ft_plant_factory() -> None:
     plants = [rose, oak, cactus, sunflower, fern]
     for i in range(5):
         print("created: ", end="")
-        plant.show((plants[i]))
+        plants[i].show()
 
 
 if __name__ == "__main__":

@@ -13,9 +13,9 @@ def ft_garden_data() -> None:
     sunflower = plant("Sunflower", 80, 45)
     cactus = plant("Cactus", 15, 120)
     print("=== Garden Plant Registry ===")
-    plant.show(rose)
-    plant.show(sunflower)
-    plant.show(cactus)
+    rose.show()
+    sunflower.show()
+    cactus.show()
 
 
 if __name__ == "__main__":
