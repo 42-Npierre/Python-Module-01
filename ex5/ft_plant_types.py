@@ -1,4 +1,4 @@
-class plant:
+class Plant:
     def __init__(self, name: str, height: float, age: int):
         self._name = name
         if (height < 0):
@@ -49,7 +49,7 @@ class plant:
         print(f"{self._name}: Current age: {self._age} days")
 
 
-class Tree(plant):
+class Tree(Plant):
     def __init__(self, name: str, height: float,
                  age: int, trunk_diameter: float) -> None:
         super().__init__(name, height, age)
@@ -64,7 +64,7 @@ class Tree(plant):
         print(f" Trunk diameter: {self._trunk_diameter}cm")
 
 
-class Flower(plant):
+class Flower(Plant):
     def __init__(self, name: str, height: float, age: int, color: str) -> None:
         super().__init__(name, height, age)
         self._color = color
@@ -82,7 +82,7 @@ class Flower(plant):
             print(f"{self._name} has not bloomed yet")
 
 
-class Vegetable(plant):
+class Vegetable(Plant):
     def __init__(self, name: str, height: float, age: int,
                  harvest_season: str, nutritional_value: int) -> None:
         super().__init__(name, height, age)

@@ -1,4 +1,4 @@
-class plant:
+class Plant:
     def __init__(self, name: str, height: float, age: int):
         self.name = name
         self.height = height
@@ -18,7 +18,7 @@ class plant:
 
 
 def ft_plant_growth() -> None:
-    rose = plant("Rose", 25, 2)
+    rose = Plant("Rose", 25, 2)
     print("=== Garden Plant Growth ===")
     rose.show()
     for n in range(7):

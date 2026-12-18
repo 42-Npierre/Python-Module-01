@@ -1,4 +1,4 @@
-class plant:
+class Plant:
     def __init__(self, name: str, height: float, age: int):
         self._name = name
         if (height < 0):
@@ -49,7 +49,7 @@ class plant:
 
 def ft_garden_security() -> None:
     print("=== Garden Securiry System ===")
-    rose = plant("Rose", 15.0, 10)
+    rose = Plant("Rose", 15.0, 10)
     print("created: ", end="")
     rose.show()
     print()

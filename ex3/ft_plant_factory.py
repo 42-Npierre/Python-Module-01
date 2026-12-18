@@ -1,4 +1,4 @@
-class plant:
+class Plant:
     def __init__(self, name: str, height: float, age: int):
         self.name = name
         self.height = height
@@ -18,11 +18,11 @@ class plant:
 
 
 def ft_plant_factory() -> None:
-    rose = plant("Rose", 25.0, 30)
-    oak = plant("Oak", 200.0, 365)
-    cactus = plant("Cactus", 5.0, 90)
-    sunflower = plant("Sunflower", 80.0, 45)
-    fern = plant("Fern", 15.0, 120)
+    rose = Plant("Rose", 25.0, 30)
+    oak = Plant("Oak", 200.0, 365)
+    cactus = Plant("Cactus", 5.0, 90)
+    sunflower = Plant("Sunflower", 80.0, 45)
+    fern = Plant("Fern", 15.0, 120)
     plants = [rose, oak, cactus, sunflower, fern]
     for i in range(5):
         print("created: ", end="")
