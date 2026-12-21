@@ -50,7 +50,7 @@ class Plant:
 
     def get_stats(self) -> None:
         print(f"[statistics for {self._name}]")
-        print(f"Stats: {self.stats.grows_get()} grow,"
+        print(f"Stats: {self.stats.grows_get()} grow, "
               f"{self.stats.ages_get()} age, {self.stats.shows_get()} show")
 
     def age_increase(self) -> None:
@@ -116,7 +116,7 @@ class Tree(Plant):
 
     def get_stats(self) -> None:
         print(f"[statistics for {self._name}]")
-        print(f"Stats: {self.stats.grows_get()} grow,"
+        print(f"Stats: {self.stats.grows_get()} grow, "
               f"{self.stats.ages_get()} age, {self.stats.shows_get()} show")
         print(f"Shade: {self.stats.produce_shade_get()}")
 
