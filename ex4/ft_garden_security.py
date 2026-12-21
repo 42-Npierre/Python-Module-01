@@ -15,6 +15,7 @@ class Plant:
             self._age = age
         self._growpot = round(height / 100, 2)
         self._fullgrowth = 0.0
+
     def age_increase(self) -> None:
         self._age = self._age + 1
 
@@ -46,6 +47,7 @@ class Plant:
 
     def get_age(self) -> None:
         print(f"{self._name}: Current age: {self._age} days")
+
 
 def ft_garden_security() -> None:
     print("=== Garden Securiry System ===")
